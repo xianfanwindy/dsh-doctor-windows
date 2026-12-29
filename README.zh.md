@@ -65,7 +65,7 @@ Doctor 不执行 network request、telemetry 或 report upload，也不执行发
 
 ## 兼容性
 
-版本 1 支持 Windows 10 和 Windows 11，PowerShell 5.1 或 PowerShell 7，Node.js `^22.19.0 || >=24.0.0`，以及位于 `PATH` 的 DSH command。Cordis bundle smoke 已针对 `@deepseek-ai/dsh@0.1.0-rc.8` 验证。
+版本 1 支持 Windows 10 和 Windows 11，PowerShell 5.1 或 PowerShell 7，Node.js `^22.19.0 || >=24.0.0`，以及位于 `PATH` 的 DSH command。Cordis bundle smoke 已针对 `@deepseek-ai/dsh@0.1.0-rc.8` 验证；插件 API 已针对 `@deepseek-ai/dsh-tools@0.3.0-rc.4` 与 `0.4.0-rc.1` 通过类型检查与单测。
 
 ## 限制
 

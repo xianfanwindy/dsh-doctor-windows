@@ -65,7 +65,7 @@ The doctor performs no network request, telemetry, or report upload, and does no
 
 ## Compatibility
 
-Version 1 supports Windows 10 and Windows 11 with PowerShell 5.1 or PowerShell 7, Node.js `^22.19.0 || >=24.0.0`, and a DSH command on `PATH`. The Cordis bundle smoke is verified against `@deepseek-ai/dsh@0.1.0-rc.8`.
+Version 1 supports Windows 10 and Windows 11 with PowerShell 5.1 or PowerShell 7, Node.js `^22.19.0 || >=24.0.0`, and a DSH command on `PATH`. The Cordis bundle smoke is verified against `@deepseek-ai/dsh@0.1.0-rc.8`; the plugin API is type-checked and unit-tested against `@deepseek-ai/dsh-tools@0.3.0-rc.4` and `0.4.0-rc.1`.
 
 ## Limitations
 

@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { promisify } from 'node:util'
 import { Context } from '@deepseek-ai/cordis'
 import { ToolRuntime, validateJsonSchemaValue } from '@deepseek-ai/dsh-tools'
+import { NativeToolRegistry } from '@deepseek-ai/dsh-tools/src/native-registry.ts'
 import { describe, expect, it, vi } from 'vitest'
 import type { SanitizedReport } from '../src/redact.ts'
 
@@ -37,6 +38,7 @@ function createRegistryFixture(): { readonly ctx: Context, readonly tools: ToolR
   const ctx = new Context()
   ctx.provide('systemPrompt', { tools() {} })
   const tools = new ToolRuntime(ctx)
+  tools.setRoot(new NativeToolRegistry())
   return { ctx, tools, register: vi.spyOn(tools, 'register') }
 }
 

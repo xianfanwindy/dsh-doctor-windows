@@ -6,16 +6,37 @@
   "type": "module",
   "sideEffects": false,
   "packageManager": "pnpm@11.7.0",
-  "engines": { "node": "^22.19.0 || >=24.0.0" },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": "^0.1.0-rc.8 || ^0.3.0-rc.4 || ^0.4.0-rc.1"
+  },
   "main": "./lib/index.mjs",
   "types": "./lib/index.d.mts",
   "exports": {
-    ".": { "types": "./lib/index.d.mts", "default": "./lib/index.mjs" },
-    "./plugin": { "types": "./lib/plugin.d.mts", "default": "./lib/plugin.mjs" }
+    ".": {
+      "types": "./lib/index.d.mts",
+      "default": "./lib/index.mjs"
+    },
+    "./plugin": {
+      "types": "./lib/plugin.d.mts",
+      "default": "./lib/plugin.mjs"
+    }
   },
-  "bin": { "dsh-doctor": "lib/cli.mjs" },
-  "files": ["lib", "cordis.patch.yml", "README.md", "README.zh.md", "LICENSE"],
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "bin": {
+    "dsh-doctor": "lib/cli.mjs"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
   "scripts": {
     "build": "tsdown",
     "typecheck": "tsc --noEmit",
@@ -31,11 +52,11 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-tools": "^0.1.0-rc.8"
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.8 || ^0.3.0-rc.4 || ^0.4.0-rc.1"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.0.1",
-    "@deepseek-ai/dsh-tools": "0.1.0-rc.8",
+    "@deepseek-ai/cordis": "^4.3.0",
+    "@deepseek-ai/dsh-tools": "0.4.0-rc.1",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.20.0",
     "@types/semver": "^7.7.1",
