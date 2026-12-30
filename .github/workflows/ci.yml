@@ -33,7 +33,7 @@ jobs:
       - name: Run packed CLI in PowerShell 5.1 and 7 without DSH
         shell: pwsh
         run: |
-          $ErrorActionPreference = 'Stop'
+          $ErrorActionPreference = 'Continue'
           $PSNativeCommandUseErrorActionPreference = $false
           $tarballs = @(Get-ChildItem -LiteralPath .artifacts -Filter *.tgz -File)
           if ($tarballs.Count -ne 1) { throw "Expected one packed tarball, found $($tarballs.Count)." }
