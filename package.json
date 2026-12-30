@@ -1,8 +1,16 @@
 {
   "name": "dsh-doctor-windows",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read-only Windows startup diagnostics for DeepSeek Harness",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xianfanwindy/dsh-doctor-windows.git"
+  },
+  "homepage": "https://github.com/xianfanwindy/dsh-doctor-windows#readme",
+  "bugs": {
+    "url": "https://github.com/xianfanwindy/dsh-doctor-windows/issues"
+  },
   "type": "module",
   "sideEffects": false,
   "packageManager": "pnpm@11.7.0",
