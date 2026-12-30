@@ -34,6 +34,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $false
           $tarballs = @(Get-ChildItem -LiteralPath .artifacts -Filter *.tgz -File)
           if ($tarballs.Count -ne 1) { throw "Expected one packed tarball, found $($tarballs.Count)." }
           $runRoot = Join-Path $env:RUNNER_TEMP ("dsh-doctor-ci-" + [guid]::NewGuid().ToString('N'))
