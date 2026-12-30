@@ -33,7 +33,7 @@ jobs:
       - name: Run packed CLI in PowerShell 5.1 and 7 without DSH
         shell: pwsh
         run: |
-          $ErrorActionPreference = 'Continue'
+          $ErrorActionPreference = 'Stop'
           $PSNativeCommandUseErrorActionPreference = $false
           $tarballs = @(Get-ChildItem -LiteralPath .artifacts -Filter *.tgz -File)
           if ($tarballs.Count -ne 1) { throw "Expected one packed tarball, found $($tarballs.Count)." }
@@ -80,6 +80,7 @@ jobs:
           } finally {
             Remove-Item -LiteralPath $runRoot -Recurse -Force
           }
+          exit 0
       - name: Install verified DSH for bundle lifecycle smoke
         shell: pwsh
         run: |
